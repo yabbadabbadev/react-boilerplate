@@ -6,7 +6,7 @@ Minimal boilerplate for React with TypeScript, Vite, Oxlint, and Vitest browser-
 
 - **React 19** + **TypeScript 7** + **Vite 8**
 - **Oxlint** for linting, **Prettier** for formatting
-- **Vitest 4** (browser mode via Playwright) + **pepito** for testing
+- **Vitest 5** (browser mode via Playwright) + **pepito** for testing
 - **MSW** for network mocking
 
 ## Scripts
